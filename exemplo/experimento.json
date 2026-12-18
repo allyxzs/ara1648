@@ -1,0 +1,35 @@
+{
+  "board": "Uno",
+  "duration_min": 60,
+  "battery_mah": 2000,
+  "sensors": [
+    {
+      "name": "DHT22",
+      "pin": "D2",
+      "kind": "digital",
+      "current_ma": 2.5,
+      "sample_ms": 2000
+    },
+    {
+      "name": "soil probe",
+      "pin": "A0",
+      "kind": "analog",
+      "current_ma": 15,
+      "sample_ms": 5000
+    },
+    {
+      "name": "light sensor",
+      "pin": "A1",
+      "kind": "analog",
+      "current_ma": 8,
+      "sample_ms": 1000
+    },
+    {
+      "name": "OLED display",
+      "pin": "SDA",
+      "kind": "i2c",
+      "current_ma": 20,
+      "sample_ms": 1000
+    }
+  ]
+}
